@@ -119,6 +119,8 @@ header{
 .category-filter {
             border-right: 1px solid #dee2e6;
             padding: 15px;
+            height: 700px;
+            overflow-y: auto;
         }
         @media (max-width: 767.98px) {
             .category-filter {
